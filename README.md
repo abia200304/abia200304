@@ -22,11 +22,11 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 | [**ML Model Deployment**](https://github.com/abia200304/ML-Model-Deployment) | Training and serving ML models (Random Forest, TCN) as a prediction app | scikit-learn, Python |
 
 
-## 📈 Currently
+##  Currently
 
-- 🔭 Working on diffusion-based image inpainting and scalable traffic forecasting
+-  Working on diffusion-based image inpainting and scalable traffic forecasting
 
 
 ---
 
-<sub>⭐ Feel free to explore my repositories, and reach out if you'd like to collaborate.</sub>
+<sub> Feel free to explore my repositories, and reach out if you'd like to collaborate.</sub>
