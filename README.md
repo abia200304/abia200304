@@ -1,4 +1,4 @@
-# Hi, I'm Abia Abraham 👋
+# Hi, I'm Abia Abraham 
 
 **MS by Research @ IIIT Hyderabad · AI / Deep Learning Researcher**
 
@@ -6,12 +6,12 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 
 ---
 
-## 🔬 Research
+##  Research
 
-- 📄 **A Dual-Stream Temporal Feature Fusion Network for Multi-Class Traffic Flow Prediction**, *IEEE Xplore, 2026* · [Code](https://github.com/abia200304/DSTFFN-Traffic-Flow)
+-  **A Dual-Stream Temporal Feature Fusion Network for Multi-Class Traffic Flow Prediction**, *IEEE Xplore, 2026* · [Code](https://github.com/abia200304/DSTFFN-Traffic-Flow)
 - 🎓 **Independent Study (Monsoon 2026)** with Prof. Deepak Gangadharan, IIIT Hyderabad
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -21,11 +21,6 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 | [**UART Telemetry with AHRS**](https://github.com/abia200304/UART-Telemetry-AHRS) | UART telemetry pipeline with AHRS orientation estimation and real-time visualization | Python, Embedded |
 | [**ML Model Deployment**](https://github.com/abia200304/ML-Model-Deployment) | Training and serving ML models (Random Forest, TCN) as a prediction app | scikit-learn, Python |
 
-## 🛠️ Tech Stack
-
-**Languages:** Python · C · SQL  
-**ML / DL:** TensorFlow · Keras · PyTorch · scikit-learn · Hugging Face Diffusers · YOLOv8  
-**Tools:** NumPy · Pandas · Matplotlib · Jupyter · Git · Linux · Google Colab
 
 ## 📈 Currently
 
