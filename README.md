@@ -9,7 +9,7 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 ##  Research
 
 -  **A Dual-Stream Temporal Feature Fusion Network for Multi-Class Traffic Flow Prediction**, *IEEE Xplore, 2026* · [Code](https://github.com/abia200304/DSTFFN-Traffic-Flow)
-- 🎓 **Independent Study (Monsoon 2026)** with Prof. Deepak Gangadharan, IIIT Hyderabad
+-  **Independent Study (Monsoon 2026)** with Prof. Deepak Gangadharan, IIIT Hyderabad
 
 ##  Featured Projects
 
