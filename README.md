@@ -30,7 +30,7 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 ## 📈 Currently
 
 - 🔭 Working on diffusion-based image inpainting and scalable traffic forecasting
-- 🤝 Open to research collaborations and ML internships
+
 
 ---
 
