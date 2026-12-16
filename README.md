@@ -2,7 +2,7 @@
 
 **MS by Research @ IIIT Hyderabad · AI / Deep Learning Researcher**
 
-I work on **time-series forecasting**, **generative models** and **edge AI**, with a focus on models that are accurate *and* deployable.
+I work on **time-series forecasting**, **generative models** and **edge AI**, with a focus on models that are accurate and deployable.
 
 ---
 
