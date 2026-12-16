@@ -6,11 +6,8 @@ I work on **time-series forecasting**, **generative models** and **edge AI**, wi
 
 ---
 
-##  Research Domain
--  Intelligent Transport Systems
--  Diffusion Models
   
-## Publication
+## My Publication
 -  **A Dual-Stream Temporal Feature Fusion Network for Multi-Class Traffic Flow Prediction**, *IEEE Xplore, 2026*
 -  .[Link to access the paper](https://ieeexplore.ieee.org/document/11757211)· [Code](https://github.com/abia200304/DSTFFN-Traffic-Flow)
 
